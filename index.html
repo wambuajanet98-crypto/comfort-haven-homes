@@ -106,12 +106,30 @@ nav a:hover {
     gap: 20px;
 }
 
-.gallery img {
-    width: 100%;
-    height: 280px;
-    object-fit: cover;
+
+.gallery-item {
+    background: white;
     border-radius: 12px;
-    box-shadow: 0 5px 15px #00000020;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 5px 15px #00000015;
+    text-align: center;
+}
+
+.gallery-item h3 {
+    color: #183b32;
+    margin: 15px 10px 5px;
+}
+
+.gallery-item p {
+    padding: 0 12px;
+    font-size: 14px;
+    color: #666;
+}
+
+.gallery-item img {
+    border-radius: 0;
+    box-shadow: none;
 }
 
 .facilities {
@@ -191,20 +209,43 @@ footer {
     <p class="price">KSh 2,500 per night</p>
 </section>
 
+
 <section class="container" id="gallery">
-    <h2>Explore Our Accommodation</h2>
+
+    <h2>Experience Comfort & Luxury</h2>
+
+    <p style="text-align:center; margin-bottom:30px;">
+        Discover beautiful spaces designed for relaxation,
+        comfort and memorable stays.
+    </p>
 
     <div class="gallery">
-        <img src="images/pexels-alan-antony-279974862-18470981.jpg"
-             alt="Comfort Haven accommodation">
 
-        <img src="images/pexels-gatranro-9877337.jpg"
-             alt="Comfort Haven interior">
+        <div class="gallery-item">
+            <img src="images/pexels-alan-antony-279974862-18470981.jpg"
+                 alt="Comfort Haven accommodation">
+            <h3>Elegant Living Spaces</h3>
+            <p>Relax in a welcoming and comfortable environment.</p>
+        </div>
 
-        <img src="images/pexels-suhel-vba-1749662-3659681.jpg"
-             alt="Comfort Haven living space">
+        <div class="gallery-item">
+            <img src="images/pexels-gatranro-9877337.jpg"
+                 alt="Comfort Haven apartment interior">
+            <h3>Beautiful Interiors</h3>
+            <p>Enjoy thoughtfully arranged accommodation.</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/pexels-suhel-vba-1749662-3659681.jpg"
+                 alt="Comfort Haven living space">
+            <h3>Your Home Away From Home</h3>
+            <p>Experience comfort throughout your stay.</p>
+        </div>
+
     </div>
+
 </section>
+
 
 <section class="container" id="facilities">
     <h2>Our Facilities</h2>
