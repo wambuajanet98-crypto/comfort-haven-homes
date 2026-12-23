@@ -7,138 +7,168 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Comfort Haven Homes | Kitengela</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f8f7f3;
-            color: #333;
-            line-height: 1.6;
-        }
+body {
+    font-family: Georgia, serif;
+    background: #f8f5ef;
+    color: #333;
+    line-height: 1.7;
+}
 
-        header {
-            background: #173f35;
-            color: white;
-            padding: 25px 8%;
-            text-align: center;
-        }
+header {
+    background: #183b32;
+    color: #f5e6c8;
+    text-align: center;
+    padding: 30px 15px;
+}
 
-        header h1 {
-            font-size: 32px;
-        }
+header h1 {
+    font-size: 34px;
+    letter-spacing: 2px;
+}
 
-        nav {
-            background: #102e27;
-            padding: 12px;
-            text-align: center;
-        }
+nav {
+    background: #102b24;
+    text-align: center;
+    padding: 15px;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 15px;
-        }
+nav a {
+    color: #f5e6c8;
+    text-decoration: none;
+    margin: 0 15px;
+    font-family: Arial, sans-serif;
+}
 
-        .hero {
-            background: #dce9df;
-            text-align: center;
-            padding: 65px 20px;
-        }
+nav a:hover {
+    color: #d5ad63;
+}
 
-        .hero h2 {
-            font-size: 36px;
-            color: #173f35;
-        }
+.hero {
+    background: linear-gradient(
+        rgba(15, 35, 28, 0.55),
+        rgba(15, 35, 28, 0.55)
+    ), url("images/pexels-alan-antony-279974862-18470981.jpg");
 
-        .hero p {
-            margin: 15px 0;
-        }
+    background-size: cover;
+    background-position: center;
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
 
-        .price {
-            font-size: 25px;
-            color: #a66b26;
-            font-weight: bold;
-        }
+.hero h2 {
+    font-size: 42px;
+    max-width: 750px;
+    margin-bottom: 15px;
+}
 
-        .container {
-            max-width: 1100px;
-            margin: auto;
-            padding: 40px 20px;
-        }
+.hero p {
+    font-size: 18px;
+}
 
-        h2 {
-            text-align: center;
-            margin-bottom: 25px;
-            color: #173f35;
-        }
+.price {
+    color: #f5d28a;
+    font-size: 26px !important;
+    font-weight: bold;
+    margin: 15px 0;
+}
 
-        .gallery {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-        }
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 55px 20px;
+}
 
-        .gallery img {
-            width: 100%;
-            height: 250px;
-            object-fit: cover;
-            border-radius: 10px;
-        }
+.container h2,
+.booking h2 {
+    text-align: center;
+    color: #183b32;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
 
-        .facilities {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 15px;
-        }
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
 
-        .facility {
-            background: white;
-            padding: 20px;
-            text-align: center;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px #ddd;
-        }
+.gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px #00000020;
+}
 
-        .booking {
-            text-align: center;
-            background: #e6eee8;
-            padding: 45px 20px;
-        }
+.facilities {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+}
 
-        .booking a {
-            display: inline-block;
-            background: #218b50;
-            color: white;
-            padding: 14px 28px;
-            text-decoration: none;
-            border-radius: 6px;
-            margin-top: 15px;
-            font-weight: bold;
-        }
+.facility {
+    background: white;
+    padding: 22px;
+    text-align: center;
+    border: 1px solid #e4d6bd;
+    border-radius: 10px;
+}
 
-        footer {
-            background: #173f35;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
+.booking {
+    background: #eae2d2;
+    text-align: center;
+    padding: 55px 20px;
+}
 
-        @media (max-width: 600px) {
-            .hero h2 {
-                font-size: 27px;
-            }
+.booking a {
+    display: inline-block;
+    background: #183b32;
+    color: #f5e6c8;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+}
 
-            nav a {
-                display: inline-block;
-                margin: 5px;
-            }
-        }
-    </style>
+.booking a:hover {
+    background: #b58b48;
+    color: white;
+}
+
+footer {
+    background: #183b32;
+    color: #f5e6c8;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 29px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
+</style>
+
 </head>
 
 <body>
